@@ -96,9 +96,8 @@ The section is devided in two section seller and buyer. The api end point in eac
         "itemId": "192019019301923",
         "dateAdded" : Date the backend receives the request
     }
-
-    Note: when saving data to the DB, server should be add another field known as "sellerId" which have to be fetched from the user data from the auth header.
     ```
+    Note: when saving data to the DB, server should be add another field known as "sellerId" which have to be fetched from the user data from the auth header.
 4. sold History
     ```
     GET /seller/sold
