@@ -116,9 +116,8 @@ The section is devided in two section seller and buyer. The api end point in eac
             "buyerAdress": "Dum dum"
         }*  
     }
-
-    Note: Fetch the data from the orderBook table where sellerId is same as the user logedin. And the order should done or not. The order need to be ordered wrt the date on which sold. Each oder need to send the data of each item so that it would be easier to render on the screen.
     ```
+    Note: Fetch the data from the orderBook table where sellerId is same as the user logedin. And the order should done or not. The order need to be ordered wrt the date on which sold. Each oder need to send the data of each item so that it would be easier to render on the screen.
 5. items that are left to be sold:
     ```
     GET /seller/item/unsold
