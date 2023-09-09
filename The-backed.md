@@ -66,15 +66,17 @@ The section is devided in two section seller and buyer. The api end point in eac
     response:   
     200 Ok
     {
-        "message": "user logedin",
+        "message": "signin sucessfull",
         "token": JWT TOKEN
     }
     ```
     |Scenario|Code|message|
     |:--------|:----|:-------|
-    | invalid email|401|Invalid data|
-    | short password|401|Invalid data|
-    | both or any field missing| 400| missing mandetory data|
+    | invalid email|400|Please enter valid input|
+    | short password|400|Please enter valid input|
+    | both or any field missing| 400| Please enter valid input|
+    | valid email and invalid password| 401| Please check user username and password|
+    | email that is not present | 401| Please register to login|
 3. #### Add item to sell
     ```
     POST /seller/item
