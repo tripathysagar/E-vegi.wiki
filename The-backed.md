@@ -34,7 +34,8 @@ The section is devided in two section seller and buyer. The api end point in eac
     body: 
         {
             "username": "abc@mail.com",
-            "password": "password"
+            "password": "password",
+            "location": "madaskar"
         }
 
     response:   
