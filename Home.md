@@ -17,3 +17,6 @@ Basic functionality of the buyer:
 - a buyer should be able GET all the item available.
 - filter by location, item name and price
 - user should be able to buy the item he/she wants to buy
+
+- [Backend](https://github.com/tripathysagar/E-vegi/wiki/The-backend)
+- [Frontend](https://github.com/tripathysagar/E-vegi/wiki/The-frontend)
