@@ -1,4 +1,3 @@
----
 
 ## The Backend:
 
@@ -209,7 +208,7 @@ The section is devided in two section seller and buyer. The api end point in eac
     200 Ok
     [
         {
-            object of unsold items.
+            object of unsold items with the seller
         }
     ]
     ```
