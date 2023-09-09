@@ -264,7 +264,7 @@ The section is devided in two section seller and buyer. The api end point in eac
 
     ```
     Request:
-    GET /buyer/user
+    GET /order
     headers: 
         Authorization: Bearer JWT code
     
