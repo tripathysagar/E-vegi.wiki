@@ -134,6 +134,32 @@ The section is devided in two section seller and buyer. The api end point in eac
         }*
     }
     ```
+6. #### order
+    Aim: Buyer view all the transaction/ order history
+
+    ```
+    Request:
+    GET /seller/user
+    headers: 
+        Authorization: Bearer JWT code
+    
+    response:   
+    200 Ok
+    [
+        {
+            Each order done by the user along with it all its data
+        }
+    ]
+    ```
+    |Scenario|Code|message|
+    |:--------|:----|:-------|
+    | with out Authorization|401|unauthorized access|
+    | invalid auth code|401|unauthorized|
+
+
+
+
+
 
 
 
@@ -274,7 +300,7 @@ The section is devided in two section seller and buyer. The api end point in eac
     |Scenario|Code|message|
     |:--------|:----|:-------|
     | with out Authorization|401|unauthorized access|
-    | invaild auth code|401|unauthorized|
+    | invalid auth code|401|unauthorized|
 
 
 
