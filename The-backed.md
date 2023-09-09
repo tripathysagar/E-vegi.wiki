@@ -134,7 +134,7 @@ The section is devided in two section seller and buyer. The api end point in eac
         }*
     }
     ```
-6. #### order
+6. #### seller/user
     Aim: Buyer view all the transaction/ order history
 
     ```
@@ -279,8 +279,8 @@ The section is devided in two section seller and buyer. The api end point in eac
     |Scenario|Code|message|
     |:--------|:----|:-------|
     | with out Authorization|401|unauthorized access|
-    | invaild auth code|401|unauthorized|
-6. #### order
+    | invalid auth code|401|unauthorized|
+6. #### buyer/user
     Aim: Buyer view all the transaction/ order history
 
     ```
