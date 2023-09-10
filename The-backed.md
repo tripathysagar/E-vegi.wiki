@@ -279,7 +279,31 @@ The section is devided in two section seller and buyer. The api end point in eac
     |:--------|:----|:-------|
     | with out Authorization|401|unauthorized access|
     | invalid auth code|401|unauthorized|
+7. #### add item to the bag
+    Aim: Buyer view all the transaction/ order history
 
+    ```
+    Request:
+    GET buyer/addToBag
+    headers: 
+        Authorization: Bearer JWT code
+    body:
+    {
+       "itemId" : 123213131,
+       "quantity": 2
+    }
+
+    response:   
+    200 Ok
+    {
+      "message" : "item added to the bag"
+    }
+    ```
+    Note: the quantity should be less than available units
+    |Scenario|Code|message|
+    |:--------|:----|:-------|
+    | with out Authorization|401|unauthorized access|
+    | invalid auth code|401|unauthorized|
 
 
 
